@@ -1,0 +1,66 @@
+{
+  "seed": 42,
+  "method": "stratified-recording-level-holdout",
+  "train_count": 27,
+  "test_count": 7,
+  "labels": [
+    "HELLO",
+    "THANK_YOU"
+  ],
+  "accuracy": 1.0,
+  "confusion_matrix_rows_actual_columns_predicted": [
+    [
+      4,
+      0
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "predictions": [
+    {
+      "id": "5",
+      "actual": "HELLO",
+      "predicted": "HELLO",
+      "correct": true
+    },
+    {
+      "id": "22",
+      "actual": "HELLO",
+      "predicted": "HELLO",
+      "correct": true
+    },
+    {
+      "id": "30",
+      "actual": "HELLO",
+      "predicted": "HELLO",
+      "correct": true
+    },
+    {
+      "id": "25",
+      "actual": "HELLO",
+      "predicted": "HELLO",
+      "correct": true
+    },
+    {
+      "id": "16",
+      "actual": "THANK_YOU",
+      "predicted": "THANK_YOU",
+      "correct": true
+    },
+    {
+      "id": "19",
+      "actual": "THANK_YOU",
+      "predicted": "THANK_YOU",
+      "correct": true
+    },
+    {
+      "id": "9",
+      "actual": "THANK_YOU",
+      "predicted": "THANK_YOU",
+      "correct": true
+    }
+  ],
+  "warning": "Small dataset; split is not signer-independent and cannot establish reliable real-world ISL recognition."
+}

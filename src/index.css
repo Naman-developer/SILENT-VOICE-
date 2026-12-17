@@ -1,0 +1,41 @@
+﻿@import "tailwindcss";
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #202b35;
+  background: #f5f7f8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button, select, textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 3px solid #9acdc3;
+  outline-offset: 3px;
+}
+
+::selection {
+  background: #c9e7e1;
+  color: #163b36;
+}
